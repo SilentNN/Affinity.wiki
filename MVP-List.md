@@ -1,5 +1,5 @@
 # MVP List
-Affinity, a Discord clone, is a social media application that allows users to ?????.
+Affinity, a Discord clone, is a social media application that allows users to create and join public servers. These servers house channels show message history and allow live chat between server members. Users can friend each other and send direct messages to friends or members of mutual servers.
 
 1. Hosting on Heroku (--/--/----)
 
@@ -7,7 +7,7 @@ Affinity, a Discord clone, is a social media application that allows users to ??
 
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (creating chirps & likes)
+- Users can't access any features without logging in
 
 3. Servers (12/09/2020, 2 days)
 
