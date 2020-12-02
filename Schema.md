@@ -1,7 +1,7 @@
 # Postgres Database Schema
 
 ## `users`
-| column name       | datatype | details                   |
+| **column name**   | **datatype** | **details**           |
 |-------------------|----------|---------------------------|
 | `id`              | integer  | not null, primary key     |
 | `username`        | string   | not null, indexed         |
@@ -18,7 +18,7 @@
 - index on `session_token, unique: true`
 
 ## `servers`
-| column name   | datatype | details                        |
+| **column name**   | **datatype** | **details**           |
 |---------------|----------|--------------------------------|
 | `id`          | integer  | not null, primary key          |
 | `name`        | string   | not null                       |
@@ -31,7 +31,7 @@
 - index on `owner_id`
 
 ## `channels`
-| column name   | datatype | details                        |
+| **column name**   | **datatype** | **details**           |
 |---------------|----------|--------------------------------|
 | `id`          | integer  | not null, primary key          |
 | `name`        | string   | not null                       |
@@ -44,7 +44,7 @@
 - index on `server_id`
 
 ## `messages`
-| column name  | datatype | details                        |
+| **column name**   | **datatype** | **details**           |
 |--------------|----------|--------------------------------|
 | `id`         | integer  | not null, primary key          |
 | `body`       | text     | not null                       |
@@ -56,7 +56,7 @@
 - index on `channel_id, unique: true`
 
 ## `server_members`
-| column name  | datatype | details                        |
+| **column name**   | **datatype** | **details**           |
 |--------------|----------|--------------------------------|
 | `id`         | integer  | not null, primary key          |
 | `server_id`  | integer  | not null, indexed, foreign key |
