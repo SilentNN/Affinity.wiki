@@ -14,6 +14,7 @@ Affinity, a Discord clone, is a social media application that allows users to cr
 - Users can create, join, and leave servers
 - Server owners can pass ownership to other users
 - Users can view all servers that they are a member of
+- Users can have an alias on each server they are a member of
 
 ## 4. Channels within servers (12/11/2020, 2 days)
 
