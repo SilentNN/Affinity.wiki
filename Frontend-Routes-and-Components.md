@@ -1,0 +1,27 @@
+# Frontend Routes
+
+- `/`
+  - `Splash`
+- `/login`
+  - `SessionForm`
+- `/signup`
+  - `SessionForm`
+- `/channels/`
+  - `ServerBar`
+    - `HomeButton`
+    - `ServerIcon`
+    - `AddServerButton`
+- `/channels/@me`
+  - `HomeNavBar`
+  - `ConversationsBar`
+  - `FriendsList`
+- `/channels/@me/:conversationId`
+  - `ConversationNavBar`
+  - `ConversationsBar`
+  - `ConversationMessages`
+  - `MembersList`
+- `/channels/:serverId/:channelId`
+  - `ChannelNavBar`
+  - `ChannelList`
+  - `ChannelMessages`
+  - `MembersList`
