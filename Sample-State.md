@@ -6,19 +6,19 @@
           id: 1,
           username: "firstd",
           discriminator: 1,
-          avatar_url: "url"
+          avatarUrl: "url"
         },
          2: {
           id: 2,
           username: "secondth",
           discriminator: 3847,
-          avatar_url: "url"
+          avatarUrl: "url"
         },
          3: {
           id: 3,
           username: "thirdnt",
           discriminator: 9375,
-          avatar_url: "url"
+          avatarUrl: "url"
         },
        },
        servers: {
