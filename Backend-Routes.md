@@ -5,7 +5,7 @@
 
 ## API Endpoints
 
-### users
+### `users`
 - `GET /api/users` - returns user info
 - `POST /api/users` - sign up
 - `PATCH /api/users/:id` - edit user information - avatar, email, password, etc.
@@ -28,8 +28,8 @@
 - `DELETE /api/channels/:id` - destroy channel
 
 ### `messages`
-- GET /api/channels/:channel_id/messages - return last 50 messages of a channel
-- POST /api/channels/:channel_id/messages - create new message in a channel
-- PATCH /api/messages/:message_id - edit message
-- DELETE /api/messages/:message_id - delete message
+- `GET /api/channels/:channel_id/messages` - return last 50 messages of a channel
+- `POST /api/channels/:channel_id/messages` - create new message in a channel
+- `PATCH /api/messages/:message_id` - edit message
+- `DELETE /api/messages/:message_id` - delete message
 
