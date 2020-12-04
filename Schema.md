@@ -7,7 +7,6 @@
 | `username`        | string   | not null, indexed         |
 | `discriminator`   | integer  | not null                  |
 | `email`           | string   | not null, indexed, unique |
-| `avatar_url`      | string   |                           |
 | `password_digest` | string   | not null                  |
 | `session_token`   | string   | not null, indexed, unique |
 | `created_at`      | datetime | not null                  |
@@ -22,7 +21,6 @@
 |---------------|----------|--------------------------------|
 | `id`          | integer  | not null, primary key          |
 | `name`        | string   | not null                       |
-| `icon`        | string   |                                |
 | `owner_id`    | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
