@@ -7,6 +7,7 @@
 
 ### `users`
 - `GET /api/users` - returns user info
+- `GET /api/users/:id` - returns user info
 - `POST /api/users` - sign up
 - `PATCH /api/users/:id` - edit user information - avatar, email, password, etc.
 - `DELETE /api/users/:id` - destroy account
