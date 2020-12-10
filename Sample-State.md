@@ -96,4 +96,5 @@
       login: ["Invalid username/password combination"]
     },
     session: { currentUserId: 1 }
-  }```
+  }
+```
